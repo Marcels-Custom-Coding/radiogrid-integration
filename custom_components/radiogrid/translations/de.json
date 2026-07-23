@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Radio Grid",
+        "description": "Gemeinsamen Sender-Speicher für alle Home-Assistant-Benutzer einrichten. Es gibt nichts zu konfigurieren – einfach bestätigen."
+      }
+    },
+    "abort": {
+      "already_configured": "Radio Grid ist bereits eingerichtet."
+    }
+  }
+}

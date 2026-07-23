@@ -1,0 +1,12 @@
+{
+  "domain": "radiogrid",
+  "name": "Radio Grid (shared storage)",
+  "codeowners": ["@Marcels-Custom-Coding"],
+  "config_flow": true,
+  "documentation": "https://github.com/Marcels-Custom-Coding/radiogrid-integration",
+  "integration_type": "service",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/Marcels-Custom-Coding/radiogrid-integration/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

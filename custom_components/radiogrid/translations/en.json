@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Radio Grid",
+        "description": "Set up shared station storage for all Home Assistant users. There is nothing to configure – just confirm."
+      }
+    },
+    "abort": {
+      "already_configured": "Radio Grid is already set up."
+    }
+  }
+}
